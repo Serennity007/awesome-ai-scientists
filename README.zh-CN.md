@@ -10,7 +10,7 @@ AI for Science 不止是文献聊天机器人。正在成形的“AI 科学家�
 
 本清单把端到端研究 Agent 与它们调用的文献、领域工具分开。Star 数是 2026-12-26 快照。Demo 论文不等于经过验证的发现，请核对实验是否真实执行、结果是否经独立复核。
 
-**快照日期 2026-12-26** · **25 个条目** · **4 个分节** · **25 个 GitHub 仓库**
+**快照日期 2026-12-26** · **30 个条目** · **5 个分节** · **30 个 GitHub 仓库**
 
 ## 按约束选型
 
@@ -25,12 +25,26 @@ AI for Science 不止是文献聊天机器人。正在成形的“AI 科学家�
 | 评估数据驱动假设发现 | [DiscoveryBench](https://github.com/allenai/discoverybench) |
 | 评测 Agent 的机器学习工程能力 | [MLE-bench](https://github.com/openai/mle-bench) |
 
+## AI Builder 系列
+
+本清单是 AI Builder 六个合集之一，从本地运行到自主科研，覆盖构建 AI 系统的主要层：
+
+| 合集 | 关注点 |
+| --- | --- |
+| [Agent 记忆](https://github.com/Serennity007/awesome-agent-memory) | 记忆层、时序图谱、基准与论文 |
+| [Agent 评测](https://github.com/Serennity007/awesome-agent-evals) | Agent 基准、评测框架与可观测性工具 |
+| [本地 AI](https://github.com/Serennity007/awesome-local-ai) | 推理运行时、桌面应用、端侧部署与本地微调 |
+| [LLM 推理](https://github.com/Serennity007/awesome-llm-reasoning) | 开源推理模型、RLVR 后训练、推理时计算与基准 |
+| [AI 科学家](https://github.com/Serennity007/awesome-ai-scientists) | 自主科研系统、深度研究与科研 Agent |
+| [合成数据](https://github.com/Serennity007/awesome-synthetic-data) | 数据生成、治理、开放数据集与表格/医疗模拟 |
+
 ## 目录
 
 - [端到端自主研究系统](#端到端自主研究系统)
 - [文献检索与深度研究](#文献检索与深度研究)
 - [环境与基准](#环境与基准)
 - [领域 Agent 与科学模型](#领域-agent-与科学模型)
+- [科研 Skills、Agent 配置与实验接口](#科研-skillsagent-配置与实验接口)
 - [收录原则](#收录原则)
 
 ## 端到端自主研究系统
@@ -72,6 +86,7 @@ AI for Science 不止是文献聊天机器人。正在成形的“AI 科学家�
 | [ASTA-Bench](https://github.com/allenai/asta-bench) | 评估 AI Agent 完成数据驱动科研工作流的基准套件。 | 148 |
 | [DiscoveryBench](https://github.com/allenai/discoverybench) | 在真实数据中发现假设的基准，提供数据集与可复现的发现任务。 | 169 |
 | [MLE-bench](https://github.com/openai/mle-bench) | 来自 Kaggle 的机器学习工程基准，衡量 Agent 的端到端模型开发能力。 | 1.8k |
+| [LAB-Bench](https://github.com/Future-House/LAB-Bench) | 评估生物科研基础能力的基准数据集，覆盖文献推理到实验方案设计等任务。 | 138 |
 
 ## 领域 Agent 与科学模型
 
@@ -85,6 +100,17 @@ AI for Science 不止是文献聊天机器人。正在成形的“AI 科学家�
 | [Biomni](https://github.com/snap-stanford/Biomni) | 通用生物医学 AI Agent，在基因组学、细胞生物学和药物发现任务中编排工具与代码。 | 4.2k |
 | [Agentic Data Scientist](https://github.com/K-Dense-AI/agentic-data-scientist) | 端到端数据科学 Agent，规划分析、编写并执行代码、汇报结果。 | 856 |
 | [DeepLense AI Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) | 用 Pydantic AI 编排引力透镜科研工作流的多 Agent 框架。 | 52 |
+
+## 科研 Skills、Agent 配置与实验接口
+
+把通用编码 Agent 变成科研工作者的可复用 Skill 包、专家 Agent 配置与实验室仪器接口。
+
+| 项目 | 它解决什么 | Stars |
+| --- | --- | ---: |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 面向编码 Agent 的大型科研 Skill 库，附带生物、化学与医学数据库连接，可用于药物发现等流程。 | 61.8k |
+| [Scientific Agents](https://github.com/K-Dense-AI/scientific-agents) | 用 AGENTS.md 配置让编码 Agent 按资深科研人员的方式在特定学科中推理。 | 290 |
+| [Science Superpowers](https://github.com/K-Dense-AI/science-superpowers) | 面向 AI 研究 Agent 的可组合计算科学方法学 Skills，强调执行前先做预注册。 | 391 |
+| [Lab Instrument MCPs](https://github.com/K-Dense-AI/lab-instrument-mcps) | 开放 MCP 服务器，让 Agent 在安全限值、只读模式、审计日志与模拟器约束下操作真实实验室仪器。 | 47 |
 
 ## 收录原则
 

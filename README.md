@@ -10,7 +10,7 @@ AI for science is more than a literature chatbot. The emerging 鈥淎I scientist鈥
 
 This list separates end-to-end research agents from the literature and domain tools they call. Star counts are a 2026-12-26 snapshot. A demo paper is not a validated discovery; check whether experiments were executed and independently reviewed.
 
-**Snapshot 2026-12-26** 路 **25 entries** 路 **4 sections** 路 **25 GitHub repositories**
+**Snapshot 2026-12-26** 路 **30 entries** 路 **5 sections** 路 **30 GitHub repositories**
 
 ## Pick by constraint
 
@@ -25,12 +25,26 @@ This list separates end-to-end research agents from the literature and domain to
 | Evaluate data-driven hypothesis discovery | [DiscoveryBench](https://github.com/allenai/discoverybench) |
 | Benchmark agents on ML engineering | [MLE-bench](https://github.com/openai/mle-bench) |
 
+## The AI Builder series
+
+This list is one of six AI Builder collections, covering the layers of building AI systems from local runtimes to autonomous research:
+
+| Collection | Focus |
+| --- | --- |
+| [Agent Memory](https://github.com/Serennity007/awesome-agent-memory) | Memory layers, temporal graphs, benchmarks and papers |
+| [Agent Evals](https://github.com/Serennity007/awesome-agent-evals) | Agent benchmarks, evaluation frameworks and observability |
+| [Local AI](https://github.com/Serennity007/awesome-local-ai) | Inference runtimes, desktop apps, on-device deployment and local tuning |
+| [LLM Reasoning](https://github.com/Serennity007/awesome-llm-reasoning) | Open reasoning models, RLVR, inference-time compute and benchmarks |
+| [AI Scientists](https://github.com/Serennity007/awesome-ai-scientists) | Autonomous research systems, deep research and scientific agents |
+| [Synthetic Data](https://github.com/Serennity007/awesome-synthetic-data) | Generation, curation, open datasets and tabular/health simulation |
+
 ## Contents
 
 - [End-to-end autonomous research systems](#end-to-end-autonomous-research-systems)
 - [Literature search and deep research](#literature-search-and-deep-research)
 - [Environments and benchmarks](#environments-and-benchmarks)
 - [Domain agents and scientific models](#domain-agents-and-scientific-models)
+- [Scientific skills, agents and lab interfaces](#scientific-skills-agents-and-lab-interfaces)
 - [Curation notes](#curation-notes)
 
 ## End-to-end autonomous research systems
@@ -72,6 +86,7 @@ Evaluate whether the system discovers something real, not just whether it writes
 | [ASTA-Bench](https://github.com/allenai/asta-bench) | Benchmark suite for AI agents performing data-driven scientific research workflows. | 148 |
 | [DiscoveryBench](https://github.com/allenai/discoverybench) | Benchmark for discovering data-driven hypotheses in the wild, with datasets and reproducible discovery tasks. | 169 |
 | [MLE-bench](https://github.com/openai/mle-bench) | Kaggle-derived machine-learning engineering benchmark measuring end-to-end model development by agents. | 1.8k |
+| [LAB-Bench](https://github.com/Future-House/LAB-Bench) | Evaluation dataset for capabilities foundational to biology research, from literature reasoning to protocol design. | 138 |
 
 ## Domain agents and scientific models
 
@@ -85,6 +100,17 @@ Representative domain-specific systems in biomedicine, chemistry and protein sci
 | [Biomni](https://github.com/snap-stanford/Biomni) | General-purpose biomedical AI agent that orchestrates tools and code across genomics, cell biology and drug discovery tasks. | 4.2k |
 | [Agentic Data Scientist](https://github.com/K-Dense-AI/agentic-data-scientist) | End-to-end data-science agent that plans analyses, writes and executes code and reports results. | 856 |
 | [DeepLense AI Scientist](https://github.com/ML4SCI/DeepLense-AI-Scientist) | Multi-agent framework orchestrating gravitational-lensing scientific workflows with Pydantic AI. | 52 |
+
+## Scientific skills, agents and lab interfaces
+
+Reusable skill packs, expert-agent profiles and instrument-control bridges that turn a general coding agent into a scientific worker.
+
+| Project | What it gives you | Stars |
+| --- | --- | ---: |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Large library of ready-to-use scientific Agent Skills plus connectors to biological, chemical and medical databases for coding agents. | 61.8k |
+| [Scientific Agents](https://github.com/K-Dense-AI/scientific-agents) | AGENTS.md profiles that instruct coding agents to reason with senior-scientist habits in specific disciplines. | 290 |
+| [Science Superpowers](https://github.com/K-Dense-AI/science-superpowers) | Composable computational-science methodology skills for AI research agents, emphasizing pre-registration before execution. | 391 |
+| [Lab Instrument MCPs](https://github.com/K-Dense-AI/lab-instrument-mcps) | Open MCP servers that let agents operate real laboratory instruments with safety limits, read-only modes, audit trails and simulators. | 47 |
 
 ## Curation notes
 
