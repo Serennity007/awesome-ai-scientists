@@ -1,0 +1,76 @@
+{
+  "repo": "awesome-ai-scientists",
+  "title": "Awesome AI Scientists",
+  "tagline_en": "Open systems, deep-research tools and benchmarks that let AI agents read, hypothesize, experiment and discover.",
+  "tagline_zh": "让 AI Agent 读文献、提假设、做实验、做发现的开放系统、深度研究工具与基准。",
+  "updated": "2026-12-26",
+  "intro_en": [
+    "AI for science is more than a literature chatbot. The emerging “AI scientist” stack spans idea generation, cited retrieval, code execution, laboratory tools and automated evaluation of whether a claimed discovery is actually new and correct.",
+    "This list separates end-to-end research agents from the literature and domain tools they call. Star counts are a 2026-12-26 snapshot. A demo paper is not a validated discovery; check whether experiments were executed and independently reviewed."
+  ],
+  "intro_zh": [
+    "AI for Science 不止是文献聊天机器人。正在成形的“AI 科学家”技术栈包括想法生成、带引用的检索、代码执行、实验室工具，以及判断所谓发现是否真的新颖正确的自动评估。",
+    "本清单把端到端研究 Agent 与它们调用的文献、领域工具分开。Star 数是 2026-12-26 快照。Demo 论文不等于经过验证的发现，请核对实验是否真实执行、结果是否经独立复核。"
+  ],
+  "principles_en": [
+    "Separate idea generation, execution and review. A single model grading its own discovery is a weak evaluation loop.",
+    "Every literature claim needs a citation you can open; every numeric result needs runnable code or data.",
+    "Check whether benchmark tasks are held out. Scientific discovery benchmarks are especially vulnerable to contamination once solutions enter training data.",
+    "Domain tools need lab validation. Protein, chemistry and biomedical outputs are hypotheses for wet-lab testing, not clinical advice.",
+    "For high-stakes research, log model version, prompts, code commits and random seeds so an expert can audit the trace."
+  ],
+  "principles_zh": [
+    "把想法生成、执行和评审分开。同一个模型给自己的发现打分，是很弱的评估闭环。",
+    "每条文献结论都要有能打开的引用，每个数值结果都要有可运行代码或数据。",
+    "核对基准任务是否留出。科学发现基准尤其容易被污染，因为解法一旦进入训练数据就不再公平。",
+    "领域工具需要实验验证。蛋白、化学与生物医学输出是待湿实验检验的假设，不是临床建议。",
+    "高风险研究要记录模型版本、提示词、代码提交和随机种子，让专家能审计全过程。"
+  ],
+  "contributing_en": "One project per PR. State whether it is an end-to-end discovery system, literature tool, domain model or benchmark, and name the scientific domain and validation evidence.",
+  "contributing_zh": "每个 PR 只加一个项目。注明它是端到端发现系统、文献工具、领域模型还是基准，并写清科学领域与验证证据。",
+  "picks": [
+    {"need_en": "Generate a full research paper from an idea", "need_zh": "从想法自动生成完整研究论文", "pick": "AI Scientist v2"},
+    {"need_en": "Ask cited questions over a pile of scientific PDFs", "need_zh": "对一批科研 PDF 做带引用问答", "pick": "PaperQA"},
+    {"need_en": "Turn a topic into a cited long-form report", "need_zh": "把一个主题写成带引用的长报告", "pick": "STORM"},
+    {"need_en": "Run an iterative web research agent", "need_zh": "运行迭代式 Web 研究 Agent", "pick": "GPT Researcher"},
+    {"need_en": "Automate data-and-model R&D loops", "need_zh": "自动化数据与模型研发循环", "pick": "RD-Agent"},
+    {"need_en": "Explore a biomedical research agent", "need_zh": "尝试生物医学研究 Agent", "pick": "Biomni"},
+    {"need_en": "Evaluate data-driven hypothesis discovery", "need_zh": "评估数据驱动假设发现", "pick": "DiscoveryBench"},
+    {"need_en": "Benchmark agents on ML engineering", "need_zh": "评测 Agent 的机器学习工程能力", "pick": "MLE-bench"}
+  ],
+  "sections": [
+    {"id":"end-to-end","title_en":"End-to-end autonomous research systems","title_zh":"端到端自主研究系统","intro_en":"Systems that attempt multiple stages of the scientific loop, from idea and code to experiments and write-up.","intro_zh":"尝试覆盖科研闭环多个阶段的系统，从想法、代码到实验与写作。","items":[
+      {"name":"AI Scientist","type":"repository","url":"https://github.com/SakanaAI/AI-Scientist","stars":15182,"desc_en":"End-to-end pipeline that generates research ideas, writes experiments, runs them and drafts papers for automated review.","desc_zh":"端到端流水线：生成研究想法、编写并运行实验、起草论文并自动评审。"},
+      {"name":"AI Scientist v2","type":"repository","url":"https://github.com/SakanaAI/AI-Scientist-v2","stars":7661,"desc_en":"Agentic tree search over experiments with progressive agent-managed paper writing; reports workshop-level automated discoveries.","desc_zh":"对实验做 Agent 树搜索，并由 Agent 逐步管理论文写作；报告达到 workshop 级别的自动发现。"},
+      {"name":"AI Scientist v3","type":"repository","url":"https://github.com/SakanaAI/AI-Scientist-v3","stars":910,"desc_en":"Explores orchestrating coding agents for automated scientific co-discovery; inspect scope and validation status in the repo.","desc_zh":"探索编排编码 Agent 做科学共同发现；具体范围与验证状态以仓库为准。"},
+      {"name":"ShinkaEvolve","type":"repository","url":"https://github.com/SakanaAI/ShinkaEvolve","stars":1634,"desc_en":"Sample-efficient program evolution framework for open-ended discovery and optimization tasks.","desc_zh":"面向开放式发现与优化任务的样本高效程序进化框架。"},
+      {"name":"Agent Laboratory","type":"repository","url":"https://github.com/SamuelSchmidgall/AgentLaboratory","stars":5979,"desc_en":"Autonomous research workflow that takes a research idea through literature review, experimentation and report writing with human checkpoints.","desc_zh":"自主研究工作流，从研究想法推进文献综述、实验与报告写作，并保留人工检查点。"},
+      {"name":"RD-Agent","type":"repository","url":"https://github.com/microsoft/RD-Agent","stars":15932,"desc_en":"Microsoft framework for automating data-driven and model-driven R&D loops, including factor and model evolution.","desc_zh":"微软的研发自动化框架，覆盖数据驱动与模型驱动的研发循环，包括因子和模型演化。"},
+      {"name":"AlphaEvolve","type":"repository","url":"https://github.com/google-deepmind/alphaevolve","stars":143,"desc_en":"Google DeepMind's released resources for evolutionary coding agents that discover improved algorithms and mathematical objects.","desc_zh":"Google DeepMind 公开的进化式编码 Agent 资源，用于发现更优算法与数学对象。"},
+      {"name":"Robin","type":"repository","url":"https://github.com/Future-House/robin","stars":775,"desc_en":"Multi-agent system that automates scientific discovery loops, including hypothesis generation and experiment analysis.","desc_zh":"多 Agent 系统，自动化假设生成、实验分析等科学发现环节。"}
+    ]},
+    {"id":"literature","title_en":"Literature search and deep research","title_zh":"文献检索与深度研究","intro_en":"Retrieval and report-writing agents that ground answers in papers, web sources or private documents.","intro_zh":"把回答建立在论文、网页或私有文档之上的检索与报告写作 Agent。","items":[
+      {"name":"PaperQA","type":"repository","url":"https://github.com/Future-House/paper-qa","stars":9827,"desc_en":"High-accuracy RAG for scientific documents with citation-grounded answers and agentic search over full text.","desc_zh":"科研文档高准确率 RAG，提供带引用落点的回答，并可对全文做 Agent 检索。"},
+      {"name":"STORM","type":"repository","url":"https://github.com/stanford-oval/storm","stars":32098,"desc_en":"Knowledge-curation system that simulates expert questioning and writes long-form, cited Wikipedia-style articles.","desc_zh":"知识整理系统，模拟专家提问并生成长篇、带引用的类百科文章。"},
+      {"name":"GPT Researcher","type":"repository","url":"https://github.com/assafelovic/gpt-researcher","stars":31344,"desc_en":"Autonomous deep-research agent that plans queries, scrapes sources and produces cited research reports.","desc_zh":"自主深度研究 Agent，规划查询、抓取来源并生成带引用的研究报告。"},
+      {"name":"Deep Research (dzhng)","type":"repository","url":"https://github.com/dzhng/deep-research","stars":20012,"desc_en":"Minimal iterative deep-research agent that refines questions while combining search, scraping and LLMs.","desc_zh":"极简迭代式深度研究 Agent，结合搜索、抓取与 LLM 持续细化问题。"},
+      {"name":"Open Deep Research (Firecrawl)","type":"repository","url":"https://github.com/nickscamara/open-deep-research","stars":6315,"desc_en":"Open-source deep-research agent that reasons over web data gathered with Firecrawl.","desc_zh":"开源深度研究 Agent，对 Firecrawl 采集的网页数据进行推理。"},
+      {"name":"Local Deep Research","type":"repository","url":"https://github.com/LearningCircuit/local-deep-research","stars":9893,"desc_en":"Local and encrypted research assistant supporting local/cloud LLMs, arXiv, PubMed and private documents.","desc_zh":"本地且加密的研究助手，支持本地/云端 LLM、arXiv、PubMed 与私有文档。"},
+      {"name":"Open Deep Research (LangChain)","type":"repository","url":"https://github.com/langchain-ai/open_deep_research","stars":12669,"desc_en":"LangChain's open deep-research agent implementation; archived as a reference, still useful for reading the architecture.","desc_zh":"LangChain 的开源深度研究 Agent 实现，现已归档，仍适合作为架构参考。"}
+    ]},
+    {"id":"benchmarks","title_en":"Environments and benchmarks","title_zh":"环境与基准","intro_en":"Evaluate whether the system discovers something real, not just whether it writes plausible prose.","intro_zh":"评估系统是否真的发现了有效结果，而不只是写出貌似合理的长文。","items":[
+      {"name":"Aviary","type":"benchmark","url":"https://github.com/Future-House/aviary","stars":293,"desc_en":"Language-agent gym of challenging scientific tasks across chemistry, biology and related domains.","desc_zh":"包含化学、生物等领域的挑战性科研任务的语言 Agent 训练与评测环境。"},
+      {"name":"ASTA-Bench","type":"benchmark","url":"https://github.com/allenai/asta-bench","stars":148,"desc_en":"Benchmark suite for AI agents performing data-driven scientific research workflows.","desc_zh":"评估 AI Agent 完成数据驱动科研工作流的基准套件。"},
+      {"name":"DiscoveryBench","type":"benchmark","url":"https://github.com/allenai/discoverybench","stars":169,"desc_en":"Benchmark for discovering data-driven hypotheses in the wild, with datasets and reproducible discovery tasks.","desc_zh":"在真实数据中发现假设的基准，提供数据集与可复现的发现任务。"},
+      {"name":"MLE-bench","type":"benchmark","url":"https://github.com/openai/mle-bench","stars":1829,"desc_en":"Kaggle-derived machine-learning engineering benchmark measuring end-to-end model development by agents.","desc_zh":"来自 Kaggle 的机器学习工程基准，衡量 Agent 的端到端模型开发能力。"}
+    ]},
+    {"id":"domains","title_en":"Domain agents and scientific models","title_zh":"领域 Agent 与科学模型","intro_en":"Representative domain-specific systems in biomedicine, chemistry and protein science.","intro_zh":"生物医学、化学与蛋白质科学领域的代表性系统。","items":[
+      {"name":"AlphaFold 3","type":"repository","url":"https://github.com/google-deepmind/alphafold3","stars":8918,"desc_en":"Inference pipeline for AlphaFold 3, predicting joint structures of proteins, nucleic acids, ligands and ions.","desc_zh":"AlphaFold 3 推理管线，预测蛋白、核酸、配体与离子的联合结构。"},
+      {"name":"BioEmu","type":"repository","url":"https://github.com/microsoft/bioemu","stars":899,"desc_en":"Inference code for scalable emulation of protein equilibrium ensembles; archived code release for research use.","desc_zh":"可扩展模拟蛋白平衡构象集合的推理代码；已归档的研究发布。"},
+      {"name":"ChemCrow","type":"repository","url":"https://github.com/ur-whitelab/chemcrow-public","stars":979,"desc_en":"LLM chemistry agent augmented with expert-designed tools for synthesis planning, molecular analysis and safety checks.","desc_zh":"用专家工具增强的 LLM 化学 Agent，覆盖合成规划、分子分析与安全检查。"},
+      {"name":"Biomni","type":"repository","url":"https://github.com/snap-stanford/Biomni","stars":4165,"desc_en":"General-purpose biomedical AI agent that orchestrates tools and code across genomics, cell biology and drug discovery tasks.","desc_zh":"通用生物医学 AI Agent，在基因组学、细胞生物学和药物发现任务中编排工具与代码。"},
+      {"name":"Agentic Data Scientist","type":"repository","url":"https://github.com/K-Dense-AI/agentic-data-scientist","stars":856,"desc_en":"End-to-end data-science agent that plans analyses, writes and executes code and reports results.","desc_zh":"端到端数据科学 Agent，规划分析、编写并执行代码、汇报结果。"},
+      {"name":"DeepLense AI Scientist","type":"repository","url":"https://github.com/ML4SCI/DeepLense-AI-Scientist","stars":52,"desc_en":"Multi-agent framework orchestrating gravitational-lensing scientific workflows with Pydantic AI.","desc_zh":"用 Pydantic AI 编排引力透镜科研工作流的多 Agent 框架。"}
+    ]}
+  ]
+}
